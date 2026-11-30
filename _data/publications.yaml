@@ -6,6 +6,10 @@ papers:
     arxiv: "https://arxiv.org/abs/2610.23847"
     selected: y
 
+  - title: "[C8] Fragmentation recipe optimization via fast OPC quality prediction using random forest regression"
+    authors: "Junha Jang, Seohyun Kim, Shilong Zhang, <b><u>Dongyoon Hahm</u></b>, Youngsoo Shin"
+    venue: "SPIE Advanced Lithography + Patterning 2027"
+
   - title: "[C7] Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases"
     authors: "<b><u>Dongyoon Hahm</u></b>, <a href='https://people.csail.mit.edu/dhm/'>Dylan Hadfield-Menell</a>, <a href='https://sites.google.com/view/kiminlee/'>Kimin Lee</a>"
     venue: "ICML 2026"
