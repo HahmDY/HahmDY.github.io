@@ -4,11 +4,12 @@ papers:
     authors: "<b><u>Dongyoon Hahm</u></b>, <a href='https://wls04.github.io/'>Woogyeol Jin</a>, <a href='https://sites.google.com/site/dennislwei/'>Dennis Wei</a>, <a href='https://research.ibm.com/people/yi-zhou'>Yi Zhou</a>, <a href='https://research.ibm.com/people/nathalie-baracaldo-angel'>Nathalie Baracaldo</a>, <a href='https://sites.google.com/view/kiminlee/'>Kimin Lee</a>"
     venue: "Preprint"
     arxiv: "https://arxiv.org/abs/2610.23847"
+    website: "https://behavioral-couplings.github.io/"
     selected: y
 
   - title: "[C8] Fragmentation recipe optimization via fast OPC quality prediction using random forest regression"
-    authors: "Junha Jang, Seohyun Kim, Shilong Zhang, <b><u>Dongyoon Hahm</u></b>, Youngsoo Shin"
-    venue: "SPIE Advanced Lithography + Patterning 2027"
+    authors: "<b>Junha Jang, Seohyun Kim, Shilong Zhang, <u>Dongyoon Hahm</u>, Youngsoo Shin</b>"
+    venue: "<b>SPIE Advanced Lithography + Patterning 2027</b>"
 
   - title: "[C7] Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases"
     authors: "<b><u>Dongyoon Hahm</u></b>, <a href='https://people.csail.mit.edu/dhm/'>Dylan Hadfield-Menell</a>, <a href='https://sites.google.com/view/kiminlee/'>Kimin Lee</a>"
@@ -19,7 +20,7 @@ papers:
     selected: y
 
   - title: "[C6] Learning Multi-View Spatial Reasoning from Cross-View Relations"
-    authors: "<a href='https://sites.google.com/view/suchaejeong'>Suchae Jeong</a>, <a href='https://songjaehwi.github.io/'>Jaehwi Song</a>, <a href='https://haeone.site/'>Haeone Lee</a>, Hanna Kim, <a href='https://jiankimr.github.io/'>Jian Kim</a>, <a href='https://dgjun32.github.io/'>Dongjun Lee</a>, <a href='https://donkeyu99.github.io/'>Dongkyu Shin</a>, <a href='https://changyeon.site'>Changyeon Kim</a>, <b><u>Dongyoon Hahm</u>, <a href='https://wls04.github.io/'>Woogyeol Jin</a>, <a href='https://juheonchoi.com/'>Juheon Choi</a>, <a href='https://sites.google.com/view/kiminlee/'>Kimin Lee</a>"
+    authors: "<a href='https://sites.google.com/view/suchaejeong'>Suchae Jeong</a>, <a href='https://songjaehwi.github.io/'>Jaehwi Song</a>, <a href='https://haeone.site/'>Haeone Lee</a>, Hanna Kim, <a href='https://jiankimr.github.io/'>Jian Kim</a>, <a href='https://dgjun32.github.io/'>Dongjun Lee</a>, <a href='https://donkeyu99.github.io/'>Dongkyu Shin</a>, <a href='https://changyeon.site'>Changyeon Kim</a>, <b><u>Dongyoon Hahm</u></b>, <a href='https://wls04.github.io/'>Woogyeol Jin</a>, <a href='https://juheonchoi.com/'>Juheon Choi</a>, <a href='https://sites.google.com/view/kiminlee/'>Kimin Lee</a>"
     venue: "CVPR 2026"
     arxiv: "https://arxiv.org/abs/2603.27967"
     website: "https://cross-view-relations.github.io/"
