@@ -109,7 +109,7 @@ h4 {
   display: block;
   width: 100%;
   border-radius: inherit; }
-#cloud .personal-gallery img {
+#gureum .personal-gallery img {
   aspect-ratio: 1;
   object-fit: cover; }
 #bicycle .personal-gallery li:first-child {
@@ -145,7 +145,7 @@ h4 {
 @media (min-width: 550px) {
   .header {
     margin-top: 5rem; }
-  #cloud .personal-gallery {
+  #gureum .personal-gallery {
     grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
