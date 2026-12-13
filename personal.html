@@ -5,8 +5,8 @@ permalink: /personal/
 compact_header: true
 tabs:
   - id: cloud
-    label: Cloud
-    intro: Meet Cloud, my sweet 14-year-old <a href="https://en.wikipedia.org/wiki/Pekingese">Pekingese</a>!
+    label: Gureum
+    intro: Meet Gureum (구름, Korean for “cloud”), my sweet 14-year-old <a href="https://en.wikipedia.org/wiki/Pekingese">Pekingese</a>!
   - id: bicycle
     label: Cycling
     intro: I love cycling. In fact, when I was in middle school, I dreamed of becoming a professional cyclist.
@@ -34,6 +34,9 @@ cloud:
     alt: Cloud curled up on the floor beside a sofa
   - file: img_2118.webp
     alt: Cloud looking up with a green cap behind the head
+  - file: img_3097.webp
+    alt: Cloud sleeping with our heads touching
+    position: bottom
 bicycle:
   - file: img_0761.webp
     alt: My road bike by a riverside railing with the city skyline across the water
@@ -82,7 +85,8 @@ bicycle:
         {% assign photo_url = '/assets/' | append: tab.id | append: '/' | append: photo.file | relative_url %}
         <li>
           <a href="{{ photo_url }}">
-            <img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+            <img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async"
+                 {% if photo.position %}style="object-position: {{ photo.position | escape }};"{% endif %}>
           </a>
         </li>
         {% endfor %}
