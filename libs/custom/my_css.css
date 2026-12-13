@@ -14,12 +14,52 @@ h4 {
   color: #646464;
   font-size: 40px; /*22px*/
   margin-top: 5px; }
+.personal-intro {
+  margin-top: 1.5rem; }
+.personal-link {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: top;
+  margin-top: 1rem;
+  padding: .5rem 1.6rem .5rem .5rem;
+  color: #333;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 3rem; }
+.personal-link img {
+  border: 2px solid white;
+  border-radius: 50%; }
+.personal-link img + img {
+  margin: 0 1rem 0 -1rem; }
+.personal-link svg {
+  margin-left: 1.2rem; }
+.personal-link:hover,
+.personal-link:focus-visible {
+  color: #111;
+  border-color: #aaa; }
+.personal-link:focus-visible {
+  outline: 2px solid #555;
+  outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .personal-link svg {
+    transition: transform .18s ease; }
+  .personal-link:hover svg,
+  .personal-link:focus-visible svg {
+    transform: translateX(3px); }
+}
+.compact-header {
+  margin: 3rem 0 2rem; }
+.personal-tabs .button:focus-visible {
+  outline: 2px solid #1b7592;
+  outline-offset: 3px; }
 .paper {
     margin-bottom: 20px }
 .paper .title {
   /*text-transform: uppercase; */}
 .paper p {
   margin-bottom: 2px }
+#publications .paper p a {
+  font-weight: inherit; }
 .paper-buttons {
   margin-top: 5px }
 .paper .button {
@@ -50,6 +90,31 @@ h4 {
   margin-bottom: 0;}
 .navbar {
   display: none; }
+
+.personal-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0; }
+.personal-gallery li {
+  margin: 0; }
+.personal-gallery a {
+  display: block;
+  border-radius: .8rem; }
+.personal-gallery a:focus-visible {
+  outline: 2px solid #1b7592;
+  outline-offset: 3px; }
+.personal-gallery img {
+  display: block;
+  width: 100%;
+  border-radius: inherit; }
+#cloud .personal-gallery img {
+  aspect-ratio: 1;
+  object-fit: cover; }
+#bicycle .personal-gallery li:first-child {
+  grid-column: 1 / -1; }
+
 .title-subtitle h3 {
   margin-bottom: 0px; }
 .title-subtitle h5 {
@@ -80,6 +145,8 @@ h4 {
 @media (min-width: 550px) {
   .header {
     margin-top: 5rem; }
+  #cloud .personal-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* Larger than tablet */

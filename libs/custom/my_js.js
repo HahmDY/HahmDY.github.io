@@ -6,7 +6,7 @@ $(document).ready(function() {
       $body = $('body'),
       $window = $(window),
       $popoverLink = $('[data-popover]'),
-      navOffsetTop = $nav.offset().top,
+      navOffsetTop,
       $document = $(document),
       entityMap = {
         "&": "&amp;",
@@ -18,12 +18,37 @@ $(document).ready(function() {
       }
 
   function init() {
-    $window.on('scroll', onScroll)
-    $window.on('resize', resize)
+    if ($nav.length) {
+      navOffsetTop = $nav.offset().top
+      $window.on('scroll', onScroll)
+      $window.on('resize', resize)
+    }
     $popoverLink.on('click', openPopover)
     $document.on('click', closePopover)
     $('a[href^="#"]').on('click', smoothScroll)
+    initPersonalTabs()
     buildSnippets();
+  }
+
+  function initPersonalTabs() {
+    var $tabs = $('.personal-tabs [role="tab"]')
+
+    // Skeleton handles panel visibility; keep selection and keyboard focus in sync.
+    $tabs.on('click', function() {
+      $tabs.attr({'aria-selected': 'false', tabindex: -1})
+      $(this).attr({'aria-selected': 'true', tabindex: 0})
+    }).on('keydown', function(e) {
+      var index = $tabs.index(this)
+      switch (e.key) {
+        case 'ArrowLeft': index = (index + $tabs.length - 1) % $tabs.length; break
+        case 'ArrowRight': index = (index + 1) % $tabs.length; break
+        case 'Home': index = 0; break
+        case 'End': index = $tabs.length - 1; break
+        default: return
+      }
+      e.preventDefault()
+      $tabs.eq(index).focus().click()
+    })
   }
 
   function smoothScroll(e) {

@@ -1,0 +1,93 @@
+---
+layout: default
+title: Dongyoon's Personal Life
+permalink: /personal/
+compact_header: true
+tabs:
+  - id: cloud
+    label: Cloud
+    intro: Cloud is my dog, a <a href="https://en.wikipedia.org/wiki/Pekingese">Pekingese</a> who turned 14 this year.
+  - id: bicycle
+    label: Cycling
+    intro: I love cycling. In fact, when I was in middle school, I dreamed of becoming a professional cyclist.
+    specs:
+      Frame: Specialized Venge Elite 2017 Peter Sagan WC Edition
+      Groupset: Shimano Dura-Ace 9000 + 9300 mixed
+      Wheelset: Arma Blade 55
+    fun_fact: My bike weighs less than Cloud.
+cloud:
+  - file: img_2831.webp
+    alt: Cloud walking toward the camera against a white backdrop
+  - file: img_1480.webp
+    alt: Close-up of Cloud resting on a brown couch
+  - file: img_4719.webp
+    alt: Cloud tugging on white fabric on a couch
+  - file: img_1665.webp
+    alt: Cloud lying on a light blue blanket
+  - file: img_2183.webp
+    alt: Cloud looking up from a wooden floor
+  - file: img_3626.webp
+    alt: Cloud outdoors in a blue harness, with flowers in the background
+  - file: img_5548.webp
+    alt: Cloud lying belly-up and looking at the camera
+  - file: img_7297.webp
+    alt: Cloud curled up on the floor beside a sofa
+  - file: img_2118.webp
+    alt: Cloud looking up with a green cap behind the head
+bicycle:
+  - file: img_0761.webp
+    alt: My road bike by a riverside railing with the city skyline across the water
+  - file: img_0760.webp
+    alt: My bike beside a bed of yellow and purple flowers
+  - file: 42dbe43e.webp
+    alt: Side view of my road bike between two concrete walls
+  - file: img_2384.webp
+    alt: My bike in front of a colorful Tom and Jerry mural
+  - file: img_5617.webp
+    alt: My road bike under a streetlight at night
+---
+
+<main class="docs-section" id="personal-life">
+  <h1>Dongyoon's Personal Life</h1>
+
+  <ul class="tab-nav personal-tabs" role="tablist" aria-label="Personal life">
+    {% for tab in page.tabs %}
+    <li role="presentation">
+      <button type="button" class="button{% if forloop.first %} active{% endif %}" id="{{ tab.id }}-tab"
+              data-ref="#{{ tab.id }}" role="tab" aria-controls="{{ tab.id }}"
+              aria-selected="{{ forloop.first }}"{% unless forloop.first %} tabindex="-1"{% endunless %}>{{ tab.label }}</button>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <div class="tab-content">
+    {% for tab in page.tabs %}
+    <section class="tab-pane{% if forloop.first %} active{% endif %}" id="{{ tab.id }}" role="tabpanel" aria-labelledby="{{ tab.id }}-tab" tabindex="0">
+      <p>{{ tab.intro }}</p>
+
+      {% if tab.specs %}
+      <ul>
+        {% for spec in tab.specs %}
+        <li><strong>{{ spec[0] | escape }}:</strong> {{ spec[1] | escape }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+
+      {% if tab.fun_fact %}
+      <p>Fun fact: {{ tab.fun_fact | escape }}</p>
+      {% endif %}
+
+      <ul class="personal-gallery" role="list">
+        {% for photo in page[tab.id] %}
+        {% assign photo_url = '/assets/' | append: tab.id | append: '/' | append: photo.file | relative_url %}
+        <li>
+          <a href="{{ photo_url }}">
+            <img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</main>
