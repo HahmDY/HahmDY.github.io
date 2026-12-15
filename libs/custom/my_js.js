@@ -49,6 +49,11 @@ $(document).ready(function() {
       e.preventDefault()
       $tabs.eq(index).focus().click()
     })
+
+    // Allow direct links to a personal gallery without changing the default tab.
+    $tabs.filter(function() {
+      return this.getAttribute('data-ref') === window.location.hash
+    }).click()
   }
 
   function smoothScroll(e) {

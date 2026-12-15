@@ -15,6 +15,9 @@ tabs:
       Groupset: Shimano Dura-Ace 9000 + 9300 mixed
       Wheelset: Arma Blade 55
     fun_fact: My bike weighs less than Gureum.
+  - id: conferences
+    label: DY @ Conferences
+    intro: Four posters, three conferences, two poses.
 gureum:
   - file: img_2831.webp
   - file: img_1480.webp
@@ -33,6 +36,23 @@ bicycle:
   - file: 42dbe43e.webp
   - file: img_2384.webp
   - file: img_5617.webp
+conferences:
+  - file: icml-2026-alignment-tampering.webp
+    venue: ICML 2026
+    title: Alignment Tampering
+    position: 50% 60%
+  - file: aaai-2026-agentic-ft.webp
+    venue: AAAI 2026
+    title: Unintended Misalignment
+    position: 50% 90%
+  - file: aaai-2026-mobilesafetybench.webp
+    venue: AAAI 2026
+    title: MobileSafetyBench
+    position: 50% 92%
+  - file: acl-2025-cip.webp
+    venue: ACL 2025
+    title: Causal Influence Prompting
+    position: 50% 90%
 ---
 
 <main class="docs-section" id="personal-life">
@@ -69,10 +89,13 @@ bicycle:
         {% for photo in page[tab.id] %}
         {% assign photo_url = '/assets/' | append: tab.id | append: '/' | append: photo.file | relative_url %}
         <li>
-          <a href="{{ photo_url }}" aria-label="View {{ tab.label | escape }} photo {{ forloop.index }}">
+          <a href="{{ photo_url }}" aria-label="View {% if photo.title %}{{ photo.title | escape }} at {{ photo.venue | escape }}{% else %}{{ tab.label | escape }} photo {{ forloop.index }}{% endif %}">
             <img src="{{ photo_url }}" alt="" loading="lazy" decoding="async"
                  {% if photo.position %}style="object-position: {{ photo.position | escape }};"{% endif %}>
           </a>
+          {% if photo.title %}
+          <p class="poster-caption"><strong>{{ photo.venue | escape }}</strong> · {{ photo.title | escape }}</p>
+          {% endif %}
         </li>
         {% endfor %}
       </ul>
